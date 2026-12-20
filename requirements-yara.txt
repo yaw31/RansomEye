@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional native static-rule engine (YARA).
+yara-python==4.5.4

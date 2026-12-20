@@ -1,0 +1,6 @@
+{
+  "status": "CONSUMED",
+  "at": "2026-10-29T04:59:20.407+00:00",
+  "model_manifest_sha256": "1f58a8bf704477cc10725152bbff57b475412922c75fe9fe75c12bd7b10f7e68",
+  "sealed_test_sha256": "5a76178a30e686f6021fec7c2ded5f9cc3c274e4a107d79a4d4d6f58a58c2ee2"
+}

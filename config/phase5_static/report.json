@@ -1,0 +1,184 @@
+{
+ "schema": "ransomeye-phase5-static/1",
+ "provenance": {
+  "source": "https://github.com/Neo23x0/signature-base",
+  "commit": "c0599df8793d",
+  "retrieved": "2026-10-19"
+ },
+ "rules_kept": [
+  {
+   "file": "apt_lazarus_vhd_ransomware.yar",
+   "rule": "APT_MAL_NK_Lazarus_VHD_Ransomware_Oct20_1"
+  },
+  {
+   "file": "apt_lazarus_vhd_ransomware.yar",
+   "rule": "APT_MAL_NK_Lazarus_VHD_Ransomware_Oct20_2"
+  },
+  {
+   "file": "apt_ransom_darkbit_feb23.yar",
+   "rule": "MAL_RANSOM_DarkBit_Feb23_1"
+  },
+  {
+   "file": "apt_ransom_darkbit_feb23.yar",
+   "rule": "MAL_RANSOM_DarkBit_Feb23_2"
+  },
+  {
+   "file": "apt_ransom_lockbit_citrixbleed_nov23.yar",
+   "rule": "MAL_Backdoor_DLL_Nov23_1"
+  },
+  {
+   "file": "apt_ransom_lockbit_citrixbleed_nov23.yar",
+   "rule": "MAL_Trojan_DLL_Nov23"
+  },
+  {
+   "file": "apt_ransom_lockbit_citrixbleed_nov23.yar",
+   "rule": "MAL_DLL_Stealer_Nov23"
+  },
+  {
+   "file": "apt_ransom_lockbit_citrixbleed_nov23.yar",
+   "rule": "MAL_Python_Backdoor_Script_Nov23"
+  },
+  {
+   "file": "apt_ransom_lockbit_citrixbleed_nov23.yar",
+   "rule": "APT_RANSOM_Lockbit_ForensicArtifacts_Nov23"
+  },
+  {
+   "file": "apt_ransom_vicesociety_dec22.yar",
+   "rule": "APT_MAL_RANSOM_ViceSociety_PolyVice_Jan23_1"
+  },
+  {
+   "file": "apt_ransom_vicesociety_dec22.yar",
+   "rule": "APT_MAL_RANSOM_ViceSociety_Chily_Jan23_1"
+  },
+  {
+   "file": "crime_covid_ransom.yar",
+   "rule": "MAL_RANSOM_COVID19_Apr20_1"
+  },
+  {
+   "file": "crime_dearcry_ransom.yar",
+   "rule": "MAL_RANSOM_Crime_DearCry_Mar2021_1"
+  },
+  {
+   "file": "crime_dearcry_ransom.yar",
+   "rule": "MAL_CRIME_RANSOM_DearCry_Mar21_1"
+  },
+  {
+   "file": "crime_hermes_ransom.yar",
+   "rule": "Hermes2_1"
+  },
+  {
+   "file": "crime_mal_ransom_wadharma.yar",
+   "rule": "MAL_Ransomware_Wadhrama"
+  },
+  {
+   "file": "crime_maze_ransomware.yar",
+   "rule": "crime_win32_ransom_maze_dll_1"
+  },
+  {
+   "file": "crime_ransom_conti.yar",
+   "rule": "MAL_RANSOM_ContiCrypter"
+  },
+  {
+   "file": "crime_ransom_darkside.yar",
+   "rule": "MAL_RANSOM_Darkside_May21_1"
+  },
+  {
+   "file": "crime_ransom_darkside.yar",
+   "rule": "MAL_Ransomware_Win_DARKSIDE_v1_1"
+  },
+  {
+   "file": "crime_ransom_darkside.yar",
+   "rule": "MAL_Dropper_Win_Darkside_1"
+  },
+  {
+   "file": "crime_ransom_darkside.yar",
+   "rule": "MAL_Backdoor_Win_C3_1"
+  },
+  {
+   "file": "crime_ransom_generic.yar",
+   "rule": "SUSP_RANSOMWARE_Indicator_Jul20"
+  },
+  {
+   "file": "crime_ransom_germanwiper.yar",
+   "rule": "MAL_Ransomware_GermanWiper"
+  },
+  {
+   "file": "crime_ransom_lockergoga.yar",
+   "rule": "Ransom_LockerGoga_Mar19_1"
+  },
+  {
+   "file": "crime_ransom_prolock.yar",
+   "rule": "MAL_Prolock_Malware"
+  },
+  {
+   "file": "crime_ransom_ragna_locker.yar",
+   "rule": "MAL_RANSOM_Ragna_Locker_Apr20_1"
+  },
+  {
+   "file": "crime_ransom_ragna_locker.yar",
+   "rule": "MAL_Ransom_Ragnarlocker_July_2020_1"
+  },
+  {
+   "file": "crime_ransom_revil.yar",
+   "rule": "MAL_RANSOM_REvil_Oct20_1"
+  },
+  {
+   "file": "crime_ransom_robinhood.yar",
+   "rule": "MAL_RANSOM_RobinHood_May19_1"
+  },
+  {
+   "file": "crime_ransom_stealbit_lockbit.yar",
+   "rule": "MAL_RANSOM_Stealbit_Aug21"
+  },
+  {
+   "file": "crime_ransom_venus.yar",
+   "rule": "MAL_RANSOM_Venus_Nov22_1"
+  },
+  {
+   "file": "crime_ryuk_ransomware.yar",
+   "rule": "MAL_Ryuk_Ransomware"
+  },
+  {
+   "file": "mal_inc_ransomware.yar",
+   "rule": "MAL_RANSOM_INC_Aug24"
+  },
+  {
+   "file": "mal_ransom_esxi_attacks_feb23.yar",
+   "rule": "MAL_RANSOM_SH_ESXi_Attacks_Feb23_1"
+  },
+  {
+   "file": "mal_ransom_esxi_attacks_feb23.yar",
+   "rule": "MAL_RANSOM_ELF_ESXi_Attacks_Feb23_1"
+  },
+  {
+   "file": "mal_ransom_esxi_attacks_feb23.yar",
+   "rule": "APT_PY_ESXi_Backdoor_Dec22"
+  },
+  {
+   "file": "mal_ransom_esxi_attacks_feb23.yar",
+   "rule": "APT_SH_ESXi_Backdoor_Dec22"
+  },
+  {
+   "file": "mal_ransom_esxi_attacks_feb23.yar",
+   "rule": "MAL_RANSOM_SH_ESXi_Attacks_Feb23_2"
+  },
+  {
+   "file": "mal_ransom_esxi_attacks_feb23.yar",
+   "rule": "SUSP_ESXiArgs_Endpoint_Conf_Aug23"
+  },
+  {
+   "file": "mal_ransom_gentlemen.yar",
+   "rule": "MAL_RANSOM_Gentlemen_Jun26_1"
+  },
+  {
+   "file": "mal_ransom_lorenz.yar",
+   "rule": "MAL_RANSOM_Lorenz_May21_1"
+  }
+ ],
+ "rules_dropped": [],
+ "rule_count": 42,
+ "dropped_count": 0,
+ "source_bytes": 44752,
+ "hash_count": 55,
+ "rules_sha256": "7284d2268d37c5524eb6b9d9b8d818df8d201f31476ebf724174edad63bb706c"
+}

@@ -1,0 +1,2092 @@
+[
+ {
+  "id": "APT_MAL_NK_Lazarus_VHD_Ransomware_Oct20_1-0000",
+  "sha256": "52888b5f881f4941ae7a8f4d84de27fc502413861f96ee58ee560c09c11880d6",
+  "source": "signature-base apt_lazarus_vhd_ransomware.yar rule APT_MAL_NK_Lazarus_VHD_Ransomware_Oct20_1 (DRL 1.1)"
+ },
+ {
+  "id": "APT_MAL_NK_Lazarus_VHD_Ransomware_Oct20_1-0001",
+  "sha256": "5e78475d10418c6938723f6cfefb89d5e9de61e45ecf374bb435c1c99dd4a473",
+  "source": "signature-base apt_lazarus_vhd_ransomware.yar rule APT_MAL_NK_Lazarus_VHD_Ransomware_Oct20_1 (DRL 1.1)"
+ },
+ {
+  "id": "APT_MAL_NK_Lazarus_VHD_Ransomware_Oct20_1-0002",
+  "sha256": "6cb9afff8166976bd62bb29b12ed617784d6e74b110afcf8955477573594f306",
+  "source": "signature-base apt_lazarus_vhd_ransomware.yar rule APT_MAL_NK_Lazarus_VHD_Ransomware_Oct20_1 (DRL 1.1)"
+ },
+ {
+  "id": "APT_MAL_NK_Lazarus_VHD_Ransomware_Oct20_2-0003",
+  "sha256": "097ca829e051a4877bca093cee340180ff5f13a9c266ad4141b0be82aae1a39b",
+  "source": "signature-base apt_lazarus_vhd_ransomware.yar rule APT_MAL_NK_Lazarus_VHD_Ransomware_Oct20_2 (DRL 1.1)"
+ },
+ {
+  "id": "APT_MAL_NK_Lazarus_VHD_Ransomware_Oct20_2-0004",
+  "sha256": "73a10be31832c9f1cbbd798590411009da0881592a90feb472e80025dfb0ea79",
+  "source": "signature-base apt_lazarus_vhd_ransomware.yar rule APT_MAL_NK_Lazarus_VHD_Ransomware_Oct20_2 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_DarkBit_Feb23_2-0005",
+  "sha256": "9107be160f7b639d68fe3670de58ed254d81de6aec9a41ad58d91aa814a247ff",
+  "source": "signature-base apt_ransom_darkbit_feb23.yar rule MAL_RANSOM_DarkBit_Feb23_2 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_Backdoor_DLL_Nov23_1-0006",
+  "sha256": "cc21c77e1ee7e916c9c48194fad083b2d4b2023df703e544ffb2d6a0bfc90a63",
+  "source": "signature-base apt_ransom_lockbit_citrixbleed_nov23.yar rule MAL_Backdoor_DLL_Nov23_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_Backdoor_DLL_Nov23_1-0007",
+  "sha256": "0eb66eebb9b4d671f759fb2e8b239e8a6ab193a732da8583e6e8721a2670a96d",
+  "source": "signature-base apt_ransom_lockbit_citrixbleed_nov23.yar rule MAL_Backdoor_DLL_Nov23_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_Trojan_DLL_Nov23-0008",
+  "sha256": "e557e1440e394537cca71ed3d61372106c3c70eb6ef9f07521768f23a0974068",
+  "source": "signature-base apt_ransom_lockbit_citrixbleed_nov23.yar rule MAL_Trojan_DLL_Nov23 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_DLL_Stealer_Nov23-0009",
+  "sha256": "17a27b1759f10d1f6f1f51a11c0efea550e2075c2c394259af4d3f855bbcc994",
+  "source": "signature-base apt_ransom_lockbit_citrixbleed_nov23.yar rule MAL_DLL_Stealer_Nov23 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_Python_Backdoor_Script_Nov23-0010",
+  "sha256": "906602ea3c887af67bcb4531bbbb459d7c24a2efcb866bcb1e3b028a51f12ae6",
+  "source": "signature-base apt_ransom_lockbit_citrixbleed_nov23.yar rule MAL_Python_Backdoor_Script_Nov23 (DRL 1.1)"
+ },
+ {
+  "id": "APT_MAL_RANSOM_ViceSociety_PolyVice_Jan23_1-0011",
+  "sha256": "326a159fc2e7f29ca1a4c9a64d45b76a4a072bc39ba864c49d804229c5f6d796",
+  "source": "signature-base apt_ransom_vicesociety_dec22.yar rule APT_MAL_RANSOM_ViceSociety_PolyVice_Jan23_1 (DRL 1.1)"
+ },
+ {
+  "id": "APT_MAL_RANSOM_ViceSociety_PolyVice_Jan23_1-0012",
+  "sha256": "8c8cb887b081e0d92856fb68a7df0dabf0b26ed8f0a6c8ed22d785e596ce87f4",
+  "source": "signature-base apt_ransom_vicesociety_dec22.yar rule APT_MAL_RANSOM_ViceSociety_PolyVice_Jan23_1 (DRL 1.1)"
+ },
+ {
+  "id": "APT_MAL_RANSOM_ViceSociety_PolyVice_Jan23_1-0013",
+  "sha256": "9d9e949ecd72d7a7c4ae9deae4c035dcae826260ff3b6e8a156240e28d7dbfef",
+  "source": "signature-base apt_ransom_vicesociety_dec22.yar rule APT_MAL_RANSOM_ViceSociety_PolyVice_Jan23_1 (DRL 1.1)"
+ },
+ {
+  "id": "APT_MAL_RANSOM_ViceSociety_Chily_Jan23_1-0014",
+  "sha256": "4dabb914b8a29506e1eced1d0467c34107767f10fdefa08c40112b2e6fc32e41",
+  "source": "signature-base apt_ransom_vicesociety_dec22.yar rule APT_MAL_RANSOM_ViceSociety_Chily_Jan23_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_COVID19_Apr20_1-0015",
+  "sha256": "2779863a173ff975148cb3156ee593cb5719a0ab238ea7c9e0b0ca3b5a4a9326",
+  "source": "signature-base crime_covid_ransom.yar rule MAL_RANSOM_COVID19_Apr20_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Crime_DearCry_Mar2021_1-0016",
+  "sha256": "2b9838da7edb0decd32b086e47a31e8f5733b5981ad8247a2f9508e232589bff",
+  "source": "signature-base crime_dearcry_ransom.yar rule MAL_RANSOM_Crime_DearCry_Mar2021_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Crime_DearCry_Mar2021_1-0017",
+  "sha256": "e044d9f2d0f1260c3f4a543a1e67f33fcac265be114a1b135fd575b860d2b8c6",
+  "source": "signature-base crime_dearcry_ransom.yar rule MAL_RANSOM_Crime_DearCry_Mar2021_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Crime_DearCry_Mar2021_1-0018",
+  "sha256": "feb3e6d30ba573ba23f3bd1291ca173b7879706d1fe039c34d53a4fdcdf33ede",
+  "source": "signature-base crime_dearcry_ransom.yar rule MAL_RANSOM_Crime_DearCry_Mar2021_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_Ransomware_Wadhrama-0019",
+  "sha256": "557c68e38dce7ea10622763c10a1b9f853c236b3291cd4f9b32723e8714e5576",
+  "source": "signature-base crime_mal_ransom_wadharma.yar rule MAL_Ransomware_Wadhrama (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Darkside_May21_1-0020",
+  "sha256": "ec368752c2cf3b23efbfa5705f9e582fc9d6766435a7b8eea8ef045082c6fbce",
+  "source": "signature-base crime_ransom_darkside.yar rule MAL_RANSOM_Darkside_May21_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_Ransomware_GermanWiper-0021",
+  "sha256": "41364427dee49bf544dcff61a6899b3b7e59852435e4107931e294079a42de7c",
+  "source": "signature-base crime_ransom_germanwiper.yar rule MAL_Ransomware_GermanWiper (DRL 1.1)"
+ },
+ {
+  "id": "MAL_Ransomware_GermanWiper-0022",
+  "sha256": "708967cad421bb2396017bdd10a42e6799da27e29264f4b5fb095c0e3503e447",
+  "source": "signature-base crime_ransom_germanwiper.yar rule MAL_Ransomware_GermanWiper (DRL 1.1)"
+ },
+ {
+  "id": "Ransom_LockerGoga_Mar19_1-0023",
+  "sha256": "c97d9bbc80b573bdeeda3812f4d00e5183493dd0d5805e2508728f65977dda15",
+  "source": "signature-base crime_ransom_lockergoga.yar rule Ransom_LockerGoga_Mar19_1 (DRL 1.1)"
+ },
+ {
+  "id": "Ransom_LockerGoga_Mar19_1-0024",
+  "sha256": "7bcd69b3085126f7e97406889f78ab74e87230c11812b79406d723a80c08dd26",
+  "source": "signature-base crime_ransom_lockergoga.yar rule Ransom_LockerGoga_Mar19_1 (DRL 1.1)"
+ },
+ {
+  "id": "Ransom_LockerGoga_Mar19_1-0025",
+  "sha256": "bdf36127817413f625d2625d3133760af724d6ad2410bea7297ddc116abc268f",
+  "source": "signature-base crime_ransom_lockergoga.yar rule Ransom_LockerGoga_Mar19_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_Prolock_Malware-0026",
+  "sha256": "a6ded68af5a6e5cc8c1adee029347ec72da3b10a439d98f79f4b15801abd7af0",
+  "source": "signature-base crime_ransom_prolock.yar rule MAL_Prolock_Malware (DRL 1.1)"
+ },
+ {
+  "id": "MAL_Prolock_Malware-0027",
+  "sha256": "dfbd62a3d1b239601e17a5533e5cef53036647901f3fb72be76d92063e279178",
+  "source": "signature-base crime_ransom_prolock.yar rule MAL_Prolock_Malware (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Ragna_Locker_Apr20_1-0028",
+  "sha256": "c2bd70495630ed8279de0713a010e5e55f3da29323b59ef71401b12942ba52f6",
+  "source": "signature-base crime_ransom_ragna_locker.yar rule MAL_RANSOM_Ragna_Locker_Apr20_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_Ransom_Ragnarlocker_July_2020_1-0029",
+  "sha256": "04c9cc0d1577d5ee54a4e2d4dd12f17011d13703cdd0e6efd46718d14fd9aa87",
+  "source": "signature-base crime_ransom_ragna_locker.yar rule MAL_Ransom_Ragnarlocker_July_2020_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_REvil_Oct20_1-0030",
+  "sha256": "5966c25dc1abcec9d8603b97919db57aac019e5358ee413957927d3c1790b7f4",
+  "source": "signature-base crime_ransom_revil.yar rule MAL_RANSOM_REvil_Oct20_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_REvil_Oct20_1-0031",
+  "sha256": "f66027faea8c9e0ff29a31641e186cbed7073b52b43933ba36d61e8f6bce1ab5",
+  "source": "signature-base crime_ransom_revil.yar rule MAL_RANSOM_REvil_Oct20_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_REvil_Oct20_1-0032",
+  "sha256": "f6857748c050655fb3c2192b52a3b0915f3f3708cd0a59bbf641d7dd722a804d",
+  "source": "signature-base crime_ransom_revil.yar rule MAL_RANSOM_REvil_Oct20_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_REvil_Oct20_1-0033",
+  "sha256": "fc26288df74aa8046b4761f8478c52819e0fca478c1ab674da7e1d24e1cfa501",
+  "source": "signature-base crime_ransom_revil.yar rule MAL_RANSOM_REvil_Oct20_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_RobinHood_May19_1-0034",
+  "sha256": "21cb84fc7b33e8e31364ff0e58b078db8f47494a239dc3ccbea8017ff60807e3",
+  "source": "signature-base crime_ransom_robinhood.yar rule MAL_RANSOM_RobinHood_May19_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Stealbit_Aug21-0035",
+  "sha256": "3407f26b3d69f1dfce76782fee1256274cf92f744c65aa1ff2d3eaaaf61b0b1d",
+  "source": "signature-base crime_ransom_stealbit_lockbit.yar rule MAL_RANSOM_Stealbit_Aug21 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Stealbit_Aug21-0036",
+  "sha256": "bd14872dd9fdead89fc074fdc5832caea4ceac02983ec41f814278130b3f943e",
+  "source": "signature-base crime_ransom_stealbit_lockbit.yar rule MAL_RANSOM_Stealbit_Aug21 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Venus_Nov22_1-0037",
+  "sha256": "46f9cbc3795d6be0edd49a2c43efe6e610b82741755c5076a89eeccaf98ee834",
+  "source": "signature-base crime_ransom_venus.yar rule MAL_RANSOM_Venus_Nov22_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Venus_Nov22_1-0038",
+  "sha256": "6d8e2d8f6aeb0f4512a53fe83b2ef7699513ebaff31735675f46d1beea3a8e05",
+  "source": "signature-base crime_ransom_venus.yar rule MAL_RANSOM_Venus_Nov22_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Venus_Nov22_1-0039",
+  "sha256": "931cab7fbc0eb2bbc5768f8abdcc029cef76aff98540d9f5214786dccdb6a224",
+  "source": "signature-base crime_ransom_venus.yar rule MAL_RANSOM_Venus_Nov22_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Venus_Nov22_1-0040",
+  "sha256": "969bfe42819e30e35ca601df443471d677e04c988928b63fccb25bf0531ea2cc",
+  "source": "signature-base crime_ransom_venus.yar rule MAL_RANSOM_Venus_Nov22_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Venus_Nov22_1-0041",
+  "sha256": "db6fcd33dcb3f25890c28e47c440845b17ce2042c34ade6d6508afd461bfa21c",
+  "source": "signature-base crime_ransom_venus.yar rule MAL_RANSOM_Venus_Nov22_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Venus_Nov22_1-0042",
+  "sha256": "ee036f333a0c4a24d9aa09848e635639e481695a9209474900eb71c9e453256b",
+  "source": "signature-base crime_ransom_venus.yar rule MAL_RANSOM_Venus_Nov22_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Venus_Nov22_1-0043",
+  "sha256": "fa7ba459236c7b27a0429f1961b992ab87fc8b3427469fd98bfc272ae6852063",
+  "source": "signature-base crime_ransom_venus.yar rule MAL_RANSOM_Venus_Nov22_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_Ryuk_Ransomware-0044",
+  "sha256": "965884f19026913b2c57b8cd4a86455a61383de01dabb69c557f45bb848f6c26",
+  "source": "signature-base crime_ryuk_ransomware.yar rule MAL_Ryuk_Ransomware (DRL 1.1)"
+ },
+ {
+  "id": "MAL_Ryuk_Ransomware-0045",
+  "sha256": "b8fcd4a3902064907fb19e0da3ca7aed72a7e6d1f94d971d1ee7a4d3af6a800d",
+  "source": "signature-base crime_ryuk_ransomware.yar rule MAL_Ryuk_Ransomware (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_INC_Aug24-0046",
+  "sha256": "eaa0e773eb593b0046452f420b6db8a47178c09e6db0fa68f6a2d42c3f48e3bc",
+  "source": "signature-base mal_inc_ransomware.yar rule MAL_RANSOM_INC_Aug24 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_INC_Aug24-0047",
+  "sha256": "1754c9973bac8260412e5ec34bf5156f5bb157aa797f95ff4fc905439b74357a",
+  "source": "signature-base mal_inc_ransomware.yar rule MAL_RANSOM_INC_Aug24 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_SH_ESXi_Attacks_Feb23_1-0048",
+  "sha256": "10c3b6b03a9bf105d264a8e7f30dcab0a6c59a414529b0af0a6bd9f1d2984459",
+  "source": "signature-base mal_ransom_esxi_attacks_feb23.yar rule MAL_RANSOM_SH_ESXi_Attacks_Feb23_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_ELF_ESXi_Attacks_Feb23_1-0049",
+  "sha256": "11b1b2375d9d840912cfd1f0d0d04d93ed0cddb0ae4ddb550a5b62cd044d6b66",
+  "source": "signature-base mal_ransom_esxi_attacks_feb23.yar rule MAL_RANSOM_ELF_ESXi_Attacks_Feb23_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Gentlemen_Jun26_1-0050",
+  "sha256": "22b38dad7da097ea03aa28d0614164cd25fafeb1383dbc15047e34c8050f6f67",
+  "source": "signature-base mal_ransom_gentlemen.yar rule MAL_RANSOM_Gentlemen_Jun26_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Gentlemen_Jun26_1-0051",
+  "sha256": "f918535f974591ef031bd0f30a8171e3da27a6754e6426a8ba095f83195661c8",
+  "source": "signature-base mal_ransom_gentlemen.yar rule MAL_RANSOM_Gentlemen_Jun26_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Lorenz_May21_1-0052",
+  "sha256": "4b1170f7774acfdc5517fbe1c911f2bd9f1af498f3c3d25078f05c95701cc999",
+  "source": "signature-base mal_ransom_lorenz.yar rule MAL_RANSOM_Lorenz_May21_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Lorenz_May21_1-0053",
+  "sha256": "8258c53a44012f6911281a6331c3ecbd834b6698b7d2dbf4b1828540793340d1",
+  "source": "signature-base mal_ransom_lorenz.yar rule MAL_RANSOM_Lorenz_May21_1 (DRL 1.1)"
+ },
+ {
+  "id": "MAL_RANSOM_Lorenz_May21_1-0054",
+  "sha256": "c0c99b141b014c8e2a5c586586ae9dc01fd634ea977e2714fbef62d7626eb3fb",
+  "source": "signature-base mal_ransom_lorenz.yar rule MAL_RANSOM_Lorenz_May21_1 (DRL 1.1)"
+ },
+ {
+  "id": "mb-Akira-0000",
+  "sha256": "adef929e7c44596ed1cb4c1300826874fc48d6adc9edde45f0cfa45e9792ef42",
+  "source": "MalwareBazaar signature=Akira first_seen=2026-09-09 09:15:27 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0001",
+  "sha256": "5f73fd2184ffc262f1bdac74b8f15c589f8d5cf986625ff687ecd32928241f80",
+  "source": "MalwareBazaar signature=Akira first_seen=2026-09-09 07:19:55 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0002",
+  "sha256": "def3fe8d07d5370ac6e105b1a7872c77e193b4b39a6e1cc9cfc815a36e909904",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-08-26 09:06:02 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0003",
+  "sha256": "fe9ce5213926fe31b6d7f6f9411ecbad6e088f122b2d33d4ceb54410ccf8182f",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-08-11 16:57:27 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0004",
+  "sha256": "fe210ab25c1e0f651a93f0f4c5f64091e0e3d45ba80924d9c5dca8339dd3024b",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-08-06 03:49:47 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0005",
+  "sha256": "636feebdc134785412571bf29231038768c81ddee60ddd15e7d928754011f898",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-07-06 19:25:35 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0006",
+  "sha256": "06c2a137c31aae5d02b4d7df61ffd31f1af9a9e59978f15b3f7265cc751bff1f",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-07-05 03:17:49 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0007",
+  "sha256": "fc2b499708b2d20545c140906b0484546c8b3ff21341b8a5acd18f2063fa2bb5",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-07-02 19:21:17 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0008",
+  "sha256": "6e1c3a2825b9121f4553114b9500f41de6bcf38a2aa42f87dbe789b993dbade7",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-07-01 08:35:49 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0009",
+  "sha256": "aa1f4e8e7066b57f594ebed05e931932277c35495ba407f1f97675c6ce4be5cc",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-06-29 04:17:18 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0010",
+  "sha256": "d7959a93b70f0a1bb25c08da1f2ff2298e3e6934e7829e5ed148ab8565f59572",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-06-29 04:16:57 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0011",
+  "sha256": "c8c7515ca777b92b6f6a355e0ff5d0f4f712bb13d6d5735789a09fc3ed7de8fa",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-06-29 04:16:37 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0012",
+  "sha256": "cb9d4202d4f495091a046b7fc3fdaa9306343b8402b741a45e3add7cafc95eee",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-06-25 06:52:38 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0013",
+  "sha256": "4afda03ddeb1c62a1f87765ea383f920621134c3f6362959cb9993c24752fcb0",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-06-25 06:48:21 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0014",
+  "sha256": "2a9257c6c74e37d051f78ed5abaa620b71b27fa3604798af077256a128d911bb",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-06-12 15:14:06 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0015",
+  "sha256": "2afafaf2823e9918d17cdca28648ec94e4d7eabf95b936342456a75be0a1a658",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-06-12 15:13:41 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0016",
+  "sha256": "2b00a02196b87445633cabde506b4387979504cf60955f0b40cf2e4da4f0fd23",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-06-12 15:13:20 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0017",
+  "sha256": "2b28270c1675990a2c78b31faab547fb75948dd1c2b22e892377ee5e40abebc2",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-06-12 15:12:54 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0018",
+  "sha256": "2b8b37175c09c75394bfbd5a2cf1eff28a4956fb3e7c6f24ea53c1b966d77153",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-06-12 15:12:31 (CC0)"
+ },
+ {
+  "id": "mb-Akira-0019",
+  "sha256": "2bfe3fba2e94b1a4f8ae0ea767b64084390155bb4d57cc39e13c15b181f8d377",
+  "source": "MalwareBazaar signature=Akira first_seen=2025-06-12 15:12:09 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0020",
+  "sha256": "197fb4b7ef3b7394eb87cb5e513a79cc1e90f91dab71bf202cc5fc8ec1e2c0d2",
+  "source": "MalwareBazaar signature=Babuk first_seen=2026-08-29 12:58:14 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0021",
+  "sha256": "b54fac5e1433492ab96c5486cd854bf0ddf4446d0d96720feea780516d40450c",
+  "source": "MalwareBazaar signature=Babuk first_seen=2026-08-29 12:57:38 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0022",
+  "sha256": "ae409f3d835b583fd60657a894398589d3f712dcb72c85d8057fc81571d73cec",
+  "source": "MalwareBazaar signature=Babuk first_seen=2026-05-09 18:42:53 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0023",
+  "sha256": "624391da604c4f5a032783234edc2f22338150656d90179a910e1e45cbfaf566",
+  "source": "MalwareBazaar signature=Babuk first_seen=2025-12-27 12:10:23 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0024",
+  "sha256": "d792ec4dc1e5fca5dac1f612d86168f36b701e44ea4d13f4cc79b308644f3724",
+  "source": "MalwareBazaar signature=Babuk first_seen=2025-12-27 12:09:48 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0025",
+  "sha256": "542d67073cbc5c7ce38ebcd31809591f54e000d901048c9e11870faa98cbf67d",
+  "source": "MalwareBazaar signature=Babuk first_seen=2025-08-08 17:51:04 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0026",
+  "sha256": "09175b12be9491968e6d9f8878a634156075da518a31f416956fbd0c50fa36d0",
+  "source": "MalwareBazaar signature=Babuk first_seen=2025-08-03 08:31:08 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0027",
+  "sha256": "4cd313662dab4c93a7e0b4f19d66e92d8263f17265832b95da52468b60be7075",
+  "source": "MalwareBazaar signature=Babuk first_seen=2025-07-07 02:38:19 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0028",
+  "sha256": "db28d5d2a0e2b0320748a4f68156463642ab59671a3c8f7266c23fdffe186ac1",
+  "source": "MalwareBazaar signature=Babuk first_seen=2025-01-23 06:06:26 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0029",
+  "sha256": "a8df7571e871d22f13ba3eb376eddd1f73ce241d24caa878494e1805219b342a",
+  "source": "MalwareBazaar signature=Babuk first_seen=2025-01-20 09:23:51 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0030",
+  "sha256": "30a8cf3e6863030c762b468bf48d679f3dd053a80793770443938fa18de89617",
+  "source": "MalwareBazaar signature=Babuk first_seen=2024-12-13 05:09:48 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0031",
+  "sha256": "f0ec54b9dc2e64c214e92b521933cee172283ff5c942cf84fae4ec5b03abab55",
+  "source": "MalwareBazaar signature=Babuk first_seen=2024-12-13 05:08:59 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0032",
+  "sha256": "5874159ac61ab0349f29c8336c6d31d27c4df181318942ace320f4a6c6d24abe",
+  "source": "MalwareBazaar signature=Babuk first_seen=2024-11-11 11:42:53 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0033",
+  "sha256": "dc90560d7198bf824b65ba2cfbe403d84d38113f41a1aa2f37f8d827fd9e0ceb",
+  "source": "MalwareBazaar signature=Babuk first_seen=2024-11-01 17:51:41 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0034",
+  "sha256": "dd5f751faed9a681dc66611ed67efb0f651837e80a0b7492051e1674d418b08c",
+  "source": "MalwareBazaar signature=Babuk first_seen=2024-11-01 17:51:26 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0035",
+  "sha256": "bed5049fe66cfdbde47b6d4530a1512341752e6190e50ddf902121a9d9461f6b",
+  "source": "MalwareBazaar signature=Babuk first_seen=2024-11-01 17:51:08 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0036",
+  "sha256": "113c3c3aeafbc59615cc23cd47b0cb1f22145ed6d7bfeca283c3fdf4d8076881",
+  "source": "MalwareBazaar signature=Babuk first_seen=2024-11-01 17:50:55 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0037",
+  "sha256": "53bf41beef030d39bf962e0a267544cc6fc7f67954e14d6bdf3de7738f3e6e9f",
+  "source": "MalwareBazaar signature=Babuk first_seen=2024-11-01 17:50:48 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0038",
+  "sha256": "a1145bfafd1fe4ab5db7d03836af4289d0622bf596f30a50320accb02e337157",
+  "source": "MalwareBazaar signature=Babuk first_seen=2024-11-01 17:50:39 (CC0)"
+ },
+ {
+  "id": "mb-Babuk-0039",
+  "sha256": "87db70368910dbf29c3dac5f39466c59631087120add02c405338706dfc369ca",
+  "source": "MalwareBazaar signature=Babuk first_seen=2024-10-17 18:06:30 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0040",
+  "sha256": "a120203700369c2bb7ca8abd7d49a89070d73b4c0625203539c4fd47dc2231b9",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2026-09-04 06:46:11 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0041",
+  "sha256": "89c211c8dd4963f489b9b785ac887cfc0e6780bcdb54ee1df8fc19f2a825eafa",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2025-07-25 03:04:06 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0042",
+  "sha256": "a8894d8a71082d2a2d8799129eada9db0b280fce75945f4323e230ec26ec28d0",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2024-11-01 18:03:33 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0043",
+  "sha256": "2413841b2f5f656e269f61644d3957847b199107bb6b141c3208a03df59f0759",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2024-10-27 06:47:04 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0044",
+  "sha256": "1c1b2d7f790750d60a14bd661dae5c5565f00c6ca7d03d062adcecda807e1779",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2024-10-27 06:46:57 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0045",
+  "sha256": "1354254499b2e3353708747d36c334074f40c1f726ea7590384f2192c972f8c3",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2024-10-27 06:46:50 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0046",
+  "sha256": "11129aad3b5baa1d118ec0ee3922278c194e43f6e2f0fcef221c65e5f4490d3b",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2024-10-27 06:46:44 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0047",
+  "sha256": "05ebae760340fe44362ab7c8f70b2d89d6c9ba9b9ee8a9f747b2f19d326c3431",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2024-10-27 06:46:36 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0048",
+  "sha256": "3d8713641264c41cd6784c5569c1447299fba88633070e40e70bb3ae2b4c5a4e",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2024-07-22 17:08:46 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0049",
+  "sha256": "723d1cf3d74fb3ce95a77ed9dff257a78c8af8e67a82963230dd073781074224",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2023-06-12 19:15:04 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0050",
+  "sha256": "d982401b64ae312363fafadcfdedabdd7c13ad89651767c5c6bc0fef03f63fb4",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2023-06-01 18:19:47 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0051",
+  "sha256": "c61a3b75e95ea37acb0d7653126ce080c807caf182c5002d2a2185e87f533dd6",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2023-05-14 18:30:53 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0052",
+  "sha256": "df5b004be71717362e6b1ad22072f9ee4113b95b5d78c496a90857977a9fb415",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2023-02-27 20:02:32 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0053",
+  "sha256": "2558d0817586306d0ddf7beadd371785cd0a0b7ed860ac62760dbbc92866008a",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2023-02-08 10:45:35 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0054",
+  "sha256": "e28188e516db1bda9015c30de59a2e91996b67c2e2b44989a6b0f562577fd757",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2022-12-02 01:44:45 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0055",
+  "sha256": "c4c8be0c939e4c24e11bad90549e3951b7969e78056d819425ca53e87af8d8ed",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2022-12-02 01:44:30 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0056",
+  "sha256": "350ba7fca67721c74385faff083914ecdd66ef107a765dfb7ac08b38d5c9c0bd",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2022-12-02 01:44:15 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0057",
+  "sha256": "ab24df3877345cfab2c946d8a714f1ef17fe18c6744034b44ec0c83a3b613195",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2022-12-02 01:44:00 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0058",
+  "sha256": "07117c02a09410f47a326b52c7f17407e63ba5e6ff97277446efc75b862d2799",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2022-12-02 01:43:45 (CC0)"
+ },
+ {
+  "id": "mb-BlackBasta-0059",
+  "sha256": "5211ad84270862e68026ce8e6c15c1f8499551e19d2967c349b46d3f8cfcdcaa",
+  "source": "MalwareBazaar signature=BlackBasta first_seen=2022-12-02 01:43:28 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0060",
+  "sha256": "df8d000833243acc0004595b3a8d4b66fcd7b76d8685d5c2ff61ee2a40a0e92c",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-12-15 21:32:00 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0061",
+  "sha256": "bc8832f5a8911a1f6f979cbc37e33689f0066078d88bf5c14df534133175d75f",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-09-18 21:01:56 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0062",
+  "sha256": "c0e70e69d8f7432383fa37528cd42db764b73dd08eb75d72229c2a0d02e538cc",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-04-17 01:20:14 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0063",
+  "sha256": "40da7968b86654b9af30178540a4cacaf1c61476c4fcb95e438697bb5e47854f",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-04-13 18:26:38 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0064",
+  "sha256": "46daafc57c385a2d0b5516c058ead1ee9a49c7e5c0d411f546fb31985a61fe38",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-04-06 11:18:51 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0065",
+  "sha256": "62ae5ad22213d2adaf0e7cf1ce23ff47b996f60065244b63f361a22daed2bdda",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-03-19 14:08:12 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0066",
+  "sha256": "38d5f4f37686dab8b082b591224e272883644caab6a814e7751981da00523c51",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-03-19 14:07:31 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0067",
+  "sha256": "1d6d47bf20d21b860d232a358481c477c36491134ea976372c69a0483e05a556",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-03-19 14:06:56 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0068",
+  "sha256": "4729c95c7b1da0c7176d100bb5fccea3b1c467f295e37677fab3b50d41ff1ff0",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-03-14 11:38:01 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0069",
+  "sha256": "e9cef52bf082c87766bbac0b3324c3d76e66e9d5b943e751a04583dc041a0273",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-03-14 11:30:52 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0070",
+  "sha256": "e160b6348f6fbdc444125bb65dbd94606d99da48c8334c8e6b2ee4429f813293",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-03-10 21:47:28 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0071",
+  "sha256": "aba1639c22467782c13a6dbe25c7b79e75b40ab440b7b54454ae9bc54dd6ae51",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-03-06 13:05:26 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0072",
+  "sha256": "6253659a160638bb4622dcf28a4f0e0474129794827de68bc276bc4b29e0addf",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-03-06 13:04:00 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0073",
+  "sha256": "82c3e0dffa77510e2c6b53fefa34379912b986bf5666a34f018f77038cc5bea8",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-03-06 13:02:52 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0074",
+  "sha256": "326993f7e516c7a9608bb8bdc9a7ae162ca485f70a97ede3fd9ba137878c66e5",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-02-02 06:58:16 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0075",
+  "sha256": "e3ab77bd18631ec47eeaed44753cd9d55db0db7e5961f486f5963013656dc3df",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-02-02 06:58:12 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0076",
+  "sha256": "53570d6534ecb6c826a2ae043a6d9ae6c026bbb35a48d8bb750a6b6f03525a03",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2023-02-01 15:10:26 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0077",
+  "sha256": "e5627c7b3e95c75c95e4532b3204209ed8c6786a159804702e0a3d03cdce7bed",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2022-12-20 00:26:05 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0078",
+  "sha256": "c4c49d2da33892fc0fb8d961a5d504b9f458206e0366132c8a0d017d6e8767ff",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2022-12-18 15:16:57 (CC0)"
+ },
+ {
+  "id": "mb-BlackCat-0079",
+  "sha256": "74abc075fc1d5c8985c952afc25a48ba874e76f96af4dc33414e84db9e10b9ee",
+  "source": "MalwareBazaar signature=BlackCat first_seen=2022-12-18 15:16:11 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0080",
+  "sha256": "44c72781ace7db466106bb829afbad99fe03ac00b3c8d22e8ef3419e6dcec679",
+  "source": "MalwareBazaar signature=Chaos first_seen=2026-09-24 20:01:47 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0081",
+  "sha256": "a39336a37c303473a0f318ccc674d0d06f66d5ed0cd9430e7087ac07712c79a2",
+  "source": "MalwareBazaar signature=Chaos first_seen=2026-09-24 19:49:44 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0082",
+  "sha256": "6d29b886511af8be0d0a7bbf2383ecdd86959e26445bccc4841ac9ea3c1bf1f7",
+  "source": "MalwareBazaar signature=Chaos first_seen=2026-08-09 06:37:53 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0083",
+  "sha256": "2d8b09556b0e45a68e466079e1b3e9446c94d3e671d84aeef4ea5c200d8f6255",
+  "source": "MalwareBazaar signature=Chaos first_seen=2026-07-29 13:50:26 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0084",
+  "sha256": "289a1543aff11ab276011849a03a573a68f9d71ff7ebab872d49157b7faa4b3f",
+  "source": "MalwareBazaar signature=Chaos first_seen=2026-05-07 00:06:46 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0085",
+  "sha256": "cbe100c6df230f335864b23fef453c96effc9430cb9e963f62f4f0af92512ae5",
+  "source": "MalwareBazaar signature=Chaos first_seen=2026-05-02 02:09:18 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0086",
+  "sha256": "06f6df0f5e37620beb9e3e24a8d0f7742e7d5db7d0f8c1bd4fc10a869443e4e4",
+  "source": "MalwareBazaar signature=Chaos first_seen=2026-04-12 14:18:15 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0087",
+  "sha256": "90fa246c2a502a93fa6b9d9a474659c495257228140fbfe1751decc16917d81f",
+  "source": "MalwareBazaar signature=Chaos first_seen=2026-04-12 14:18:08 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0088",
+  "sha256": "e4b53b74c46c4399d6b1001d6c1aab2fac40cd89393c86cbe89fb57a7f71cddd",
+  "source": "MalwareBazaar signature=Chaos first_seen=2026-04-05 16:42:28 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0089",
+  "sha256": "45c2cf748efd485cb1186cb88aac0ff383ed1c9d30f8afb8b2784b08262e283d",
+  "source": "MalwareBazaar signature=Chaos first_seen=2026-03-26 21:54:32 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0090",
+  "sha256": "c14140334714625be71b73008adf8f54c878e3c9f979c3e58d6518fb5efdf485",
+  "source": "MalwareBazaar signature=Chaos first_seen=2026-01-14 15:38:18 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0091",
+  "sha256": "d385e5069c4999a4d4161c038443c1682dd33dc578cd7fc9d1d5b2627e41fb5d",
+  "source": "MalwareBazaar signature=Chaos first_seen=2026-01-12 12:06:08 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0092",
+  "sha256": "869c14299d4b52a3f5b28ee46d5ccb295808f2c0bdd73bd3027689b0378baef4",
+  "source": "MalwareBazaar signature=Chaos first_seen=2025-12-26 21:20:00 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0093",
+  "sha256": "c9205c28eabfe49b13e87c10a15850f1b65fb52b3c352fe34e59c5090df7f712",
+  "source": "MalwareBazaar signature=Chaos first_seen=2025-10-16 18:55:02 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0094",
+  "sha256": "e36f31ef4c568916efe4b46a6a56a2bc45f87b08bb9ce73694f6f5a2caf9e7e1",
+  "source": "MalwareBazaar signature=Chaos first_seen=2025-09-30 15:28:21 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0095",
+  "sha256": "7e84f42879e6649dc59f4a1f10e77e6fbab29702f1723d63a617cad58b7448b6",
+  "source": "MalwareBazaar signature=Chaos first_seen=2025-09-30 15:28:19 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0096",
+  "sha256": "19b2d144baa5343de7ffad9d60724b7af4dc612e2e456c7a85382adfb4f24e54",
+  "source": "MalwareBazaar signature=Chaos first_seen=2025-09-29 14:16:14 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0097",
+  "sha256": "a2254802dd387d0e0ceb61e2849a44b51879f625b89879e29592c80da9d479a2",
+  "source": "MalwareBazaar signature=Chaos first_seen=2025-08-28 19:15:54 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0098",
+  "sha256": "12e3e2892fe31aab9eec0986e106cf2c0ad1fa9fe162dcd2cd7eb1ef3327e96c",
+  "source": "MalwareBazaar signature=Chaos first_seen=2025-08-19 19:22:56 (CC0)"
+ },
+ {
+  "id": "mb-Chaos-0099",
+  "sha256": "0ccbedd3b8c898b3f9d063b9c702ed20ddb97df64a2e5c34b9e34be89ddbd100",
+  "source": "MalwareBazaar signature=Chaos first_seen=2025-08-06 02:18:41 (CC0)"
+ },
+ {
+  "id": "mb-Clop-0100",
+  "sha256": "3320f11728458d01eef62e10e48897ec1c2277c1fe1aa2d471a16b4dccfc1207",
+  "source": "MalwareBazaar signature=Clop first_seen=2023-06-06 18:11:52 (CC0)"
+ },
+ {
+  "id": "mb-Clop-0101",
+  "sha256": "d21908dc0c08da389aa9e4829aa934ab7f250fece1430ed5a644e0590d8876f7",
+  "source": "MalwareBazaar signature=Clop first_seen=2022-02-24 05:19:23 (CC0)"
+ },
+ {
+  "id": "mb-Clop-0102",
+  "sha256": "f55e4553ed04f085bc5b93cf7e5386c3d938abcb13a95ef1d2c3f8b21c454db8",
+  "source": "MalwareBazaar signature=Clop first_seen=2022-02-24 05:19:19 (CC0)"
+ },
+ {
+  "id": "mb-Clop-0103",
+  "sha256": "e805dd0124b9f062f6b5bc9de627eabc601b9d6e8ffe1d90ee552a1ece598a89",
+  "source": "MalwareBazaar signature=Clop first_seen=2021-12-24 19:22:44 (CC0)"
+ },
+ {
+  "id": "mb-Clop-0104",
+  "sha256": "ae355c321f1fe36c9539457301a3cf5d8babc58c72a3f6a5ef160253b4002b1a",
+  "source": "MalwareBazaar signature=Clop first_seen=2021-03-21 23:53:35 (CC0)"
+ },
+ {
+  "id": "mb-Clop-0105",
+  "sha256": "15f9ed36d9efc6e570b4f506791ce2c6a849853e2f6d587f30fb12d39dba2649",
+  "source": "MalwareBazaar signature=Clop first_seen=2021-03-16 22:52:49 (CC0)"
+ },
+ {
+  "id": "mb-Clop-0106",
+  "sha256": "220c50ccf6a9d9727e9f442df42469f027d9f7a2ea833319971746280023bb0c",
+  "source": "MalwareBazaar signature=Clop first_seen=2021-02-12 23:32:46 (CC0)"
+ },
+ {
+  "id": "mb-Clop-0107",
+  "sha256": "389e03b1a1fd1c527d48df74d3c26a0483a5b105f36841193172f1ee80e62c1b",
+  "source": "MalwareBazaar signature=Clop first_seen=2020-11-24 12:47:32 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0108",
+  "sha256": "248cf7de2303284958c6a3931d3f0b24e4e90c09f934f85f2cf6962a8de96209",
+  "source": "MalwareBazaar signature=Conti first_seen=2026-09-24 19:58:47 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0109",
+  "sha256": "1e7c0f7091e8ed3687b06556cbbda638af99e35d372ba257cedb8ada4b2c43fe",
+  "source": "MalwareBazaar signature=Conti first_seen=2025-09-16 14:11:29 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0110",
+  "sha256": "a83796aa471d9710b44d2ca9196d990b189cb9cbe1846e688be8660c5a6298dd",
+  "source": "MalwareBazaar signature=Conti first_seen=2025-08-05 15:15:45 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0111",
+  "sha256": "b70e78971fc44f8413447139afe777f19fd1b0d203f2d40f66f41cd6100a1c95",
+  "source": "MalwareBazaar signature=Conti first_seen=2025-07-24 14:20:43 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0112",
+  "sha256": "b800bf6f11170ff68cd552484fa144571069513adad2d75ac7462b126b5f0816",
+  "source": "MalwareBazaar signature=Conti first_seen=2025-05-10 12:38:24 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0113",
+  "sha256": "cb97e89541d61de376a4e041b66f80181811dfadb4b4d6c094a42632017604c2",
+  "source": "MalwareBazaar signature=Conti first_seen=2025-04-11 10:55:34 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0114",
+  "sha256": "a42e791719b6f5da7dfdda6156a1f5aa9d4eaff10ddfecc731dfa50457318caa",
+  "source": "MalwareBazaar signature=Conti first_seen=2025-03-23 08:36:42 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0115",
+  "sha256": "185562f0321a292e87bb0d96fc2d4f2c613ae2d84fa57b87691e9e32df131d03",
+  "source": "MalwareBazaar signature=Conti first_seen=2025-03-23 08:36:19 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0116",
+  "sha256": "8cc0af07f6a734190daa831d3636db4d88a5c9e74872ebcfb3aa9b5beea77804",
+  "source": "MalwareBazaar signature=Conti first_seen=2025-03-20 09:56:52 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0117",
+  "sha256": "d1506903fdc36b31f8a448f127982b2559e06210bb51579bdfa4fc61871c71d6",
+  "source": "MalwareBazaar signature=Conti first_seen=2025-02-17 08:24:14 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0118",
+  "sha256": "d9243af49f96c8b66715287d0dc26dbd82eab8570d5f20629ddf9e5fe06c051c",
+  "source": "MalwareBazaar signature=Conti first_seen=2024-11-05 12:20:01 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0119",
+  "sha256": "efe36b1f343e3fc0bcc0099e2451f9af943c8c5365b01fdbd14d4ed1ada4882b",
+  "source": "MalwareBazaar signature=Conti first_seen=2023-12-10 01:19:33 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0120",
+  "sha256": "565ff723884f77bf7e744527b0eb736373183ce1cc6c6df0fdee4b2929f685c2",
+  "source": "MalwareBazaar signature=Conti first_seen=2023-12-10 01:19:20 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0121",
+  "sha256": "ff95e6d148e53e60b113f05bb54557315ec9b8af82adfaa276a21fbc561a9b77",
+  "source": "MalwareBazaar signature=Conti first_seen=2023-12-03 16:32:13 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0122",
+  "sha256": "d6c1d2e77ce21d5a026e7abf99c9fffe55d87b282f460dc737da231211a12a0d",
+  "source": "MalwareBazaar signature=Conti first_seen=2023-12-03 16:32:05 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0123",
+  "sha256": "eb3f700f8de227faa4c7fe679f5280203b709f5b88a1267f53167864158aca1d",
+  "source": "MalwareBazaar signature=Conti first_seen=2023-11-11 09:40:01 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0124",
+  "sha256": "c0a2e1ecf57ee83b649f1d8ff8dd37049865edc8b9a837f3b4ebb5e767229c23",
+  "source": "MalwareBazaar signature=Conti first_seen=2023-10-30 16:20:26 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0125",
+  "sha256": "de10ae21bb262728c616a707f90aa05088c9d8f2b810fc0f2fb1bddcf9aba938",
+  "source": "MalwareBazaar signature=Conti first_seen=2023-08-08 11:11:54 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0126",
+  "sha256": "a2581ec030e1fb08e26ddc61b11445286aaf7271932146e7e1442a49fff734de",
+  "source": "MalwareBazaar signature=Conti first_seen=2023-08-08 11:11:53 (CC0)"
+ },
+ {
+  "id": "mb-Conti-0127",
+  "sha256": "837c0f1e9749121e4f8204c2b5546964c10d4e3d85a514458c35cbc021762d5c",
+  "source": "MalwareBazaar signature=Conti first_seen=2023-08-08 11:11:51 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0128",
+  "sha256": "2210baa7b596879b413965c17f9f33dbf698ac183b2b82329d397c73dee5fc3d",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-10-25 10:05:25 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0129",
+  "sha256": "dddf7894b2e6aafa1903384759d68455c3a4a8348a7e2da3bd272555eba9bec0",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-06-09 06:52:17 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0130",
+  "sha256": "1a05cba6870798d2e73001bf872e4d579460c380c060fd051f33a703f504b8a3",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-05-13 03:11:01 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0131",
+  "sha256": "c221cb99f25328e6bf50d435b4ab3a2ff8b09f05f7cd90e5ce2006855b3aa619",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-05-09 03:13:46 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0132",
+  "sha256": "5671112c276673ee5c4630994ac0034927cee2aa05a32ca6950edbc80c56e7e8",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-05-07 03:20:12 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0133",
+  "sha256": "40a68110241e86f1cdece1dc5a6dfb72e028b40e8d55447cc3a961341b932784",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-04-16 02:56:51 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0134",
+  "sha256": "7af890c71121d682203be3b23497272f4338cdc27f5af49c41f8275d582e85e1",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-04-14 02:52:14 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0135",
+  "sha256": "ab5be9e6911b43f0974e01dabec772b968274d9b5ea39ba2ad7cd294056e5d09",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-04-06 17:53:27 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0136",
+  "sha256": "e9bbcfb5d9f42ef0dd75eb435e78d5226087679593893e0c08977694e720cd7a",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-03-27 18:07:05 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0137",
+  "sha256": "34c392448fc0818278cd19bb0841adf573e967be8a0f73bb42bb367a5835b6ea",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-03-25 04:06:35 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0138",
+  "sha256": "d4ab320cfff425eaafe322870539f5c16bfe1be83103ac093f21c1ac5f41e3b6",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-03-18 13:23:51 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0139",
+  "sha256": "245f7a3c993a0ecada1c1f8936ea82e8e48812c5758767e5d91db91324bc303a",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-03-13 11:08:36 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0140",
+  "sha256": "0cbb472b555d4cab454948ba900675db48b120afaedf246a14d87d970b233a43",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-03-11 16:45:53 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0141",
+  "sha256": "056c3790765f928e991591cd139384b6680df26313a73711add657abc369028c",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-03-11 04:57:34 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0142",
+  "sha256": "bf20b92755cd5c2542cdcef804ee795932cc4b0e070ca6b81ff8fd30908a8f97",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-03-11 04:44:28 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0143",
+  "sha256": "a43dab9c34af5a49a2a615e86db3e2bf4c5467853dd5bd4f1a1c73619b683ab2",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-03-07 04:44:04 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0144",
+  "sha256": "bd210c5759b815a64b7166aceae471ef622bccdde3b46fc971aa78bcb73f08f1",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-02-21 20:27:40 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0145",
+  "sha256": "52eeb1c0820a0a64910cd07339286bbf3045d83588f81909ea85d96d30da90e3",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-02-05 18:18:00 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0146",
+  "sha256": "6ddb4a7f6bcfffc745a376e0894424dab86e1582036257f4ff502eb70b51389e",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-02-05 18:17:38 (CC0)"
+ },
+ {
+  "id": "mb-Dharma-0147",
+  "sha256": "cdb8cab7dbcc2dd546519a03e1da8836ca233992406ba3746cbe015f2944de96",
+  "source": "MalwareBazaar signature=Dharma first_seen=2023-02-05 18:17:37 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0148",
+  "sha256": "8a99353662ccae117d2bb22efd8c43d7169060450be413af763e8ad7522d2451",
+  "source": "MalwareBazaar signature=Hive first_seen=2026-02-22 18:14:38 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0149",
+  "sha256": "977403e8a424d1a029369b715867c3056a4d0d8a1c75dcf9d84d9c56f9bcf802",
+  "source": "MalwareBazaar signature=Hive first_seen=2025-03-29 12:55:01 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0150",
+  "sha256": "81b9fd825b7d6aa23c6bd641662d4dd2e1b0fbcf3a35efb61331f17e6fff1618",
+  "source": "MalwareBazaar signature=Hive first_seen=2024-06-05 17:23:29 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0151",
+  "sha256": "8756f0619caff132b0d4dfefad4387b8d5ea134b8706f345757b92658e6e50ff",
+  "source": "MalwareBazaar signature=Hive first_seen=2023-08-01 20:06:05 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0152",
+  "sha256": "aafb0a46610064cd88ba99672e0f18456ed827cf46b2d3064487c45bac75637a",
+  "source": "MalwareBazaar signature=Hive first_seen=2023-08-01 20:05:55 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0153",
+  "sha256": "713b699c04f21000fca981e698e1046d4595f423bd5741d712fd7e0bc358c771",
+  "source": "MalwareBazaar signature=Hive first_seen=2023-07-25 23:41:28 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0154",
+  "sha256": "f297e54ce1fe9328b946b7a065f6029204f9ca26d1f9aad68592fa471c85747b",
+  "source": "MalwareBazaar signature=Hive first_seen=2023-06-21 12:36:18 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0155",
+  "sha256": "f8fc2445a9814ca8cf48a979bff7f182d6538f4d1ff438cf259268e8b4b76f86",
+  "source": "MalwareBazaar signature=Hive first_seen=2023-02-09 22:07:43 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0156",
+  "sha256": "c9a5db61aa2314d2d71e54a33f36192468b8e1a761e1307f3aa4936fe0ecc502",
+  "source": "MalwareBazaar signature=Hive first_seen=2023-01-26 19:05:27 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0157",
+  "sha256": "fafd35b8686b47ce520fdf66aad21ac0d151532af96a670314e27a333be8dcec",
+  "source": "MalwareBazaar signature=Hive first_seen=2022-12-25 11:08:33 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0158",
+  "sha256": "321d6dd9c7190b344888831600a7a8f2f1aa18710a5bf8bb992f9c90f3f565de",
+  "source": "MalwareBazaar signature=Hive first_seen=2022-12-25 11:07:14 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0159",
+  "sha256": "01ea06db82a72d8eaa3209311b20f3da34aebda948204f615c63e5cb62057538",
+  "source": "MalwareBazaar signature=Hive first_seen=2022-12-24 06:41:00 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0160",
+  "sha256": "4bc60d512816e33bfa5c6a43ee4f9f60eae20c19ecb29c896d2664b0ed225c01",
+  "source": "MalwareBazaar signature=Hive first_seen=2022-12-14 15:01:54 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0161",
+  "sha256": "80adf4f637351479d72866122d9e15765d36d212c4ef2542576603d686dfd838",
+  "source": "MalwareBazaar signature=Hive first_seen=2022-11-14 15:44:30 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0162",
+  "sha256": "f3e906f6f266737314886d829741d80a624d406ca22910fea45633a0dd7200c4",
+  "source": "MalwareBazaar signature=Hive first_seen=2022-11-14 15:44:23 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0163",
+  "sha256": "f78fdb894624b1388c1c3ec1600273d12d721da5171151d6606a625acf36ac30",
+  "source": "MalwareBazaar signature=Hive first_seen=2022-10-30 19:09:47 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0164",
+  "sha256": "a0a87db436f4dd580f730d7cbe7df9aa7d94a243aab1e600f01cde573c8d10b8",
+  "source": "MalwareBazaar signature=Hive first_seen=2022-10-30 19:09:27 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0165",
+  "sha256": "4d7e2b3eeb7958a60f9ac7a572cb2c560504f11dbd656bcfd068685b69214508",
+  "source": "MalwareBazaar signature=Hive first_seen=2022-10-30 19:08:24 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0166",
+  "sha256": "2790fbc25dae73ea4526ea5e39baf5bc9e44947258b05f43a01ec71f118e9bcb",
+  "source": "MalwareBazaar signature=Hive first_seen=2022-10-29 23:52:35 (CC0)"
+ },
+ {
+  "id": "mb-Hive-0167",
+  "sha256": "e889461b4a93fa62b03d283369cee78d914089e1e1ea502a6ca3d8107ac084f7",
+  "source": "MalwareBazaar signature=Hive first_seen=2022-10-29 23:51:53 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0168",
+  "sha256": "99b41a3ffef3e2d26ad47f46e616dae81b3991c3705a7892a92e2ffd74307658",
+  "source": "MalwareBazaar signature=LockBit first_seen=2026-08-19 09:11:13 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0169",
+  "sha256": "47c6ba872eea70cf59233fabbdb6d1978cfc7c5602d4710b4f3d123e91f91822",
+  "source": "MalwareBazaar signature=LockBit first_seen=2026-02-05 15:43:26 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0170",
+  "sha256": "a61687dca6e71baa451a3ba677299af8c0b8d576f7e348609aa43162ca550dc3",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-12-19 11:58:10 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0171",
+  "sha256": "637be4d4df565ad9299be22e19deacaa343f05d56fb9ea0a201fb012ac8f4df9",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-12-06 17:31:25 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0172",
+  "sha256": "032690f113289d50b672fb3e95b64c801454e8e07fe3cdcb072efeaabcc7a374",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-12-01 12:07:20 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0173",
+  "sha256": "bfe5a9f95eabd077326eb54b3079b4f2d1739952ef24686523045c470bbd6152",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-11-09 08:51:23 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0174",
+  "sha256": "4dc06ecee904b9165fa699b026045c1b6408cc7061df3d2a7bc2b7b4f0879f4d",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-09-20 01:27:29 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0175",
+  "sha256": "90b06f07eb75045ea3d4ba6577afc9b58078eafeb2cdd417e2a88d7ccf0c0273",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-09-20 01:27:01 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0176",
+  "sha256": "180e93a091f8ab584a827da92c560c78f468c45f2539f73ab2deb308fb837b38",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-09-20 01:26:23 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0177",
+  "sha256": "7ea5afbc166c4e23498aa9747be81ceaf8dad90b8daa07a6e4644dc7c2277b82",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-09-15 06:07:35 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0178",
+  "sha256": "25fba0e92d00184dde662c7d30aff006851dba296daa6f6f82ce797b66789ed2",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-06-25 08:04:17 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0179",
+  "sha256": "7a42a2591858a6901ad37d4669a9c9a78a981b1d670c3dbfeef23500eae972c1",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-06-25 08:02:33 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0180",
+  "sha256": "f53f84ac24e0ae43cd5b59a0e031d6423f8dce2400d21e0d59ea5511b57f256f",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-06-25 08:01:22 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0181",
+  "sha256": "33e5396c26b5fff35264d758f66244d54372a93be3bc83a27bb1ebef58b1528c",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-06-25 08:00:12 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0182",
+  "sha256": "392f4f64305a84b2c1451761f931fe21eae4a1329864c5a83c3fdc8356b07ef9",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-06-21 23:20:57 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0183",
+  "sha256": "771a06e3a1bdb42a7249d1c888e740c2bc46ba30b54490188c17f6c84ca96e26",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-05-08 06:50:51 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0184",
+  "sha256": "f734bc911b2662cc5fad02e4750911bfc9c150b14735c3a984ddade48c3eacd4",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-05-01 23:54:53 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0185",
+  "sha256": "9a007e70a934bc617f93d4c2ea08f2b7c6238562529bc90d89c990bd7d2983c4",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-04-22 08:32:11 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0186",
+  "sha256": "7ed131e9cf7d7f87b0c7e95e121025f35f526c927e8dda59196c9022870193b1",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-04-22 06:33:45 (CC0)"
+ },
+ {
+  "id": "mb-LockBit-0187",
+  "sha256": "67ac04c1b7526288194e53da33cc0e9661687fd4fbbf12156e5ef6dd2a4108eb",
+  "source": "MalwareBazaar signature=LockBit first_seen=2025-03-14 22:59:59 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0188",
+  "sha256": "0a26eab06e82c211b5e8c44599e481bc9a8360ca75e5bf3aa1540d1b075643f5",
+  "source": "MalwareBazaar signature=Mallox first_seen=2026-08-10 14:52:36 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0189",
+  "sha256": "06699c98ed2ef759b2434ac5777a2886b966c0ffa1c96c046f5cde77fe833784",
+  "source": "MalwareBazaar signature=Mallox first_seen=2024-11-05 12:21:29 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0190",
+  "sha256": "2289706f678585059502a24283e0f55d56cf477524753c606f64825bba66fca8",
+  "source": "MalwareBazaar signature=Mallox first_seen=2024-05-31 17:27:28 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0191",
+  "sha256": "e0b6c83aa3aeff6d7d5fb4b5863cc94ca6158e12fd049d6863322bafb244a41d",
+  "source": "MalwareBazaar signature=Mallox first_seen=2024-05-31 04:10:02 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0192",
+  "sha256": "c714df0154f2b6fc8a82aa35281836c664bd3fbf4be3efc7e8b5b94ac87fc0a6",
+  "source": "MalwareBazaar signature=Mallox first_seen=2024-05-31 04:07:03 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0193",
+  "sha256": "45a236e7aa80515aafb6c656c758faad6e77fb435b35bfa407aef3918212078d",
+  "source": "MalwareBazaar signature=Mallox first_seen=2024-05-31 04:04:44 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0194",
+  "sha256": "df29d5c4a750663440ce76d6804ce88e03faeef9591ec0b3b9ca348a6c930b7f",
+  "source": "MalwareBazaar signature=Mallox first_seen=2023-11-06 18:40:29 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0195",
+  "sha256": "134c23ec245a8e10995adfa594154b61bf94e1e5016cf5daeb2b8d594bb16448",
+  "source": "MalwareBazaar signature=Mallox first_seen=2023-07-26 18:32:54 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0196",
+  "sha256": "6de853a9d15eed7187d4a0c758a51e9f992be6ccc8c2d2145e2a37e957e306ed",
+  "source": "MalwareBazaar signature=Mallox first_seen=2023-07-24 17:09:28 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0197",
+  "sha256": "9acbc6b9342e22059c02db89c629d56b2ada8b56abe94f2a901ed1252beac2cd",
+  "source": "MalwareBazaar signature=Mallox first_seen=2023-07-08 04:26:12 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0198",
+  "sha256": "5ccff9af23c18998221f45396732539d18e330454327d1e7450095c682d8c552",
+  "source": "MalwareBazaar signature=Mallox first_seen=2023-06-06 05:47:23 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0199",
+  "sha256": "e7178a4bad4407316b85894307df32fdf85b597455364eb8ec4d407749e852ce",
+  "source": "MalwareBazaar signature=Mallox first_seen=2022-12-23 07:28:59 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0200",
+  "sha256": "cda99e504a122208862739087cf16b4838e9f051acfcbeb9ec794923b414c018",
+  "source": "MalwareBazaar signature=Mallox first_seen=2022-11-16 05:30:56 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0201",
+  "sha256": "1f793f973fd906f9736aa483c613b82d5d2d7b0e270c5c903704f9665d9e1185",
+  "source": "MalwareBazaar signature=Mallox first_seen=2022-11-08 07:47:33 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0202",
+  "sha256": "f7e8a0eac54dd040e2609546fca263f2c2753802ff57e7c62d5e9ccfa04bdb1a",
+  "source": "MalwareBazaar signature=Mallox first_seen=2022-11-07 05:12:03 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0203",
+  "sha256": "584e4ad4ef01550d20494b6929c4bdd29f0a0ab47066890f140b2d4e012734a1",
+  "source": "MalwareBazaar signature=Mallox first_seen=2022-08-21 17:33:04 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0204",
+  "sha256": "a7018ff4aaaaebda06615da54ab7d3dcfe06ffda501254eb9654aa27152629bb",
+  "source": "MalwareBazaar signature=Mallox first_seen=2022-01-14 06:01:39 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0205",
+  "sha256": "4a843cec82d350fe81db4cfbe43ee13dd69584a2031f362d523ac0ebc08a0fa9",
+  "source": "MalwareBazaar signature=Mallox first_seen=2022-01-05 11:56:23 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0206",
+  "sha256": "7e6cd2bf820d81c9389c549cfe482bcdb1b57c5f39d53b63cd1efb79699e7ae6",
+  "source": "MalwareBazaar signature=Mallox first_seen=2022-01-05 11:53:36 (CC0)"
+ },
+ {
+  "id": "mb-Mallox-0207",
+  "sha256": "800b4455105a08833332092017909f9dd47bd4ebfb1cbddbe0b95658d03b8d64",
+  "source": "MalwareBazaar signature=Mallox first_seen=2021-12-31 08:31:01 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0208",
+  "sha256": "d482cac0754017ccc4e0f3b92c07f0ef4cd6dd394a6e3c7afe1fb928e487aa62",
+  "source": "MalwareBazaar signature=Maze first_seen=2026-06-06 16:00:13 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0209",
+  "sha256": "daa0ac4896cdfdae324b228d5c620fb3ab4a33ff73d991a3587a086c7ffb5e93",
+  "source": "MalwareBazaar signature=Maze first_seen=2025-04-20 02:16:58 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0210",
+  "sha256": "6a22220c0fe5f578da11ce22945b63d93172b75452996defdc2ff48756bde6af",
+  "source": "MalwareBazaar signature=Maze first_seen=2023-03-11 04:17:38 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0211",
+  "sha256": "a0a42285a7368d5ad0f6938e308bacd1cea2f0a4245ffefe9c6df695a3f78e9c",
+  "source": "MalwareBazaar signature=Maze first_seen=2022-01-02 11:37:58 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0212",
+  "sha256": "3885589a3c94d0475a6d994e4644e682f4cff93f8b4d65f37508ffe706861363",
+  "source": "MalwareBazaar signature=Maze first_seen=2022-01-02 11:36:34 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0213",
+  "sha256": "1e21459e9db8aafbae60cba51cf64a557e3ab1dd0b37141e6b423b476ee196ac",
+  "source": "MalwareBazaar signature=Maze first_seen=2021-12-24 09:15:07 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0214",
+  "sha256": "4263eacd358d5ef9efacff1f63ff79487639136c0268938755a4bfe3f5797167",
+  "source": "MalwareBazaar signature=Maze first_seen=2021-09-07 06:08:47 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0215",
+  "sha256": "311baa4d4229a8d6802d82a8d9935592bf9a7b6aaf0949f0fa0b094592f5e8a7",
+  "source": "MalwareBazaar signature=Maze first_seen=2020-12-08 00:51:44 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0216",
+  "sha256": "e8a091a84dd2ea7ee429135ff48e9f48f7787637ccb79f6c3eb42f34588bc684",
+  "source": "MalwareBazaar signature=Maze first_seen=2020-12-06 09:44:31 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0217",
+  "sha256": "53bba522663285740d740031f1878f7a4886b582ebcdbddc043afcd0dca70028",
+  "source": "MalwareBazaar signature=Maze first_seen=2020-08-06 08:03:29 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0218",
+  "sha256": "4e2554b448424859b508433e6c4a043718343febc7894a849f446dd197b47d1e",
+  "source": "MalwareBazaar signature=Maze first_seen=2020-08-06 08:03:17 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0219",
+  "sha256": "a201cfc29ea98a499a42ce0def43a1a2394ee980651791d3b46ff258fc03c151",
+  "source": "MalwareBazaar signature=Maze first_seen=2020-08-04 11:34:56 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0220",
+  "sha256": "bff478766c3a3962228a15fcaae1fbf8c31ec337a83496c4670cd3e704ead735",
+  "source": "MalwareBazaar signature=Maze first_seen=2020-07-14 16:00:23 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0221",
+  "sha256": "2c69536793ab6f3a38bd0ab79d70ad8fb271b975c8c707175246f11d5be22f8c",
+  "source": "MalwareBazaar signature=Maze first_seen=2020-06-24 12:57:03 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0222",
+  "sha256": "f03172bd32ed16df6dda8e8146d24b073b864da59d669218fcc5e97835a5e956",
+  "source": "MalwareBazaar signature=Maze first_seen=2020-06-24 12:52:55 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0223",
+  "sha256": "d65fa9ed1220cfa12d22239ca62a4b5978bb613090fc1dcb0cccdf191151d125",
+  "source": "MalwareBazaar signature=Maze first_seen=2020-06-24 12:52:44 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0224",
+  "sha256": "ac457fc7c907ca04a4aa2e243d4b5120c58d338b44771c84e0d282d625d463a0",
+  "source": "MalwareBazaar signature=Maze first_seen=2020-06-24 12:52:34 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0225",
+  "sha256": "a6bf25b3bfc2ab57ad8c1c7e130379a3a4dc0a97b6b3da04e27db79ed361e697",
+  "source": "MalwareBazaar signature=Maze first_seen=2020-06-24 12:52:22 (CC0)"
+ },
+ {
+  "id": "mb-Maze-0226",
+  "sha256": "4c051e7271b06cf26f59d2076be6e543595ae8599d7c62b55dbfbc438d6e4fe8",
+  "source": "MalwareBazaar signature=Maze first_seen=2020-06-24 12:52:10 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0227",
+  "sha256": "15208030eda48b3786f7d85d756d2bd6596ef0f465d9c8509a8f02c53fad9a10",
+  "source": "MalwareBazaar signature=Medusa first_seen=2026-02-26 18:36:10 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0228",
+  "sha256": "c966ace15bece19a119231dfaa2494f14200647fc7cb225667fb22cbb41436fd",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-11-25 20:11:51 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0229",
+  "sha256": "84cc889ff7286bccfe7d76a92565a8c1404cfee4fd6cfb22139ddaa5c11d9508",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-10-13 12:56:18 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0230",
+  "sha256": "6d000a159fe10af1b29ddf4e4015931a9e9d0a020aeef0c602d8c5419b5966e6",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-09-16 13:59:29 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0231",
+  "sha256": "f40fb93230bb13d6116c03f0181f7ee0c613248035bc42f7b7507f73246cff88",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-08-31 14:31:23 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0232",
+  "sha256": "1bad2b6e8ab16c5a692b2d05f68f7924a73a5818ddf3a9678ca8caab3568a78e",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-04-30 06:25:09 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0233",
+  "sha256": "2e62a782c84149953dd216d96fec8e0f4d4b568525bbaa0574b1aad2530d28e0",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-04-30 06:24:45 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0234",
+  "sha256": "3e19d1653c08206c55e1f835bd890b067b652b99a7b38bad4d78ad7490c6a0f8",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-04-30 06:24:17 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0235",
+  "sha256": "736de79e0a2d08156bae608b2a3e63336829d59d38d61907642149a566ebd270",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-04-30 06:23:25 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0236",
+  "sha256": "0065b818525d8a364f5d9e4b801e3408dad6576ce6d8ca5c01b19c3857a08d64",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-04-29 15:48:43 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0237",
+  "sha256": "0382f4930cb892b43c80ef147ad617c332a7c2e298502ef0e6663b2b48319460",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-04-29 15:48:19 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0238",
+  "sha256": "08b74bb2d6ec9bbdabdd92fb32d8322d2e08b45b0be069c7429675d33d5060c7",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-04-29 15:47:56 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0239",
+  "sha256": "19b65ef538144e873271f547807830a5ba31fe215f2fe7ade51a38047a80834b",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-04-29 15:47:35 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0240",
+  "sha256": "33ef66ec811267739a975c776b75787e819a26761e232f0b3eb4b32e7ef560d8",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-04-29 15:46:37 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0241",
+  "sha256": "3d091b32abd008ff392158ff4d7271f72febe6069b4b1b3ccd51a2a733e37327",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-04-29 15:45:57 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0242",
+  "sha256": "49916c9c2a9d6b3c60f541891966bfff62e9b3eb9b682ced8600e7e9415b033d",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-04-29 15:45:33 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0243",
+  "sha256": "4a0e7565db16ed833a083bc9927f032be5e6918eed712982cd76e87e99510778",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-04-29 15:45:12 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0244",
+  "sha256": "94f420e16a4eb5154076895cd8c5f677db4273d37d44b81e1d04b26e851b69fe",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-04-29 15:44:17 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0245",
+  "sha256": "9ec6bf1ad038e6c7f5bf9be374d3299df033424ef1399a8ffd892df40efd6353",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-04-29 15:43:58 (CC0)"
+ },
+ {
+  "id": "mb-Medusa-0246",
+  "sha256": "a0cebcc9f5893b2fde2806794c27b8a304a0eb863e128ad779ed5dd806ad9239",
+  "source": "MalwareBazaar signature=Medusa first_seen=2025-04-29 15:43:39 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0247",
+  "sha256": "ce40058314b131a63ee248a85505ac02b9473c1032d7bfe63b081dc57171dd3f",
+  "source": "MalwareBazaar signature=Phobos first_seen=2025-09-04 12:12:09 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0248",
+  "sha256": "68dd91e49256ee61ca05a5309db255e9ffe23e8df680ace95d48346e2a39c260",
+  "source": "MalwareBazaar signature=Phobos first_seen=2024-11-12 09:18:09 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0249",
+  "sha256": "4ff314143f6fea359946a81034ec04a4f515998fc23c6937bc5d032b02f01bea",
+  "source": "MalwareBazaar signature=Phobos first_seen=2024-07-25 01:44:19 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0250",
+  "sha256": "45de59851d68929632346d6f894dc8c1b6a5c4197db83c2e33c60631efc0b39f",
+  "source": "MalwareBazaar signature=Phobos first_seen=2024-07-07 16:48:41 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0251",
+  "sha256": "2a8353551d099c78ac100b44718a691142f8cc7879b47e842ee8491426e15c08",
+  "source": "MalwareBazaar signature=Phobos first_seen=2024-06-30 03:51:01 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0252",
+  "sha256": "c70ced34e4c01df4344e9ee4b2a42190f25ed6ac7543ee9c9579cb0ca8658256",
+  "source": "MalwareBazaar signature=Phobos first_seen=2024-06-30 03:23:24 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0253",
+  "sha256": "00723db8c6513a9b8a79b8b8cc7d9da9f23a8a5454149ed12768937ca15d1a47",
+  "source": "MalwareBazaar signature=Phobos first_seen=2024-06-04 11:24:29 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0254",
+  "sha256": "5e9902d0d003db7905864ca8a1cf4616d144f56c066156ff700a86d9fa77a09f",
+  "source": "MalwareBazaar signature=Phobos first_seen=2024-05-22 14:18:31 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0255",
+  "sha256": "9b4074d8514fd54871f04a8cb7b5341ed22652419a35798c5a388de101894031",
+  "source": "MalwareBazaar signature=Phobos first_seen=2024-05-22 13:44:03 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0256",
+  "sha256": "3d86f3bce92423415bc7beef95e13e9c8a422075e35e80185aec02f439c673ee",
+  "source": "MalwareBazaar signature=Phobos first_seen=2024-05-22 13:43:24 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0257",
+  "sha256": "4e339ff3265d346252f688e0c625fcb2425a056905302e7ffaf2e96959fc861e",
+  "source": "MalwareBazaar signature=Phobos first_seen=2024-05-22 13:41:29 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0258",
+  "sha256": "43f846c12c24a078ebe33f71e8ea3b4f75107aeb275e2c3cd9dc61617c9757fc",
+  "source": "MalwareBazaar signature=Phobos first_seen=2024-04-25 02:44:56 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0259",
+  "sha256": "000db71531e5aa8b30594d305bb3fbce8e2c71f66e2170091ef58b3c1f306f46",
+  "source": "MalwareBazaar signature=Phobos first_seen=2024-02-07 14:36:27 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0260",
+  "sha256": "41dbdaeb1dc8fe40358a5e168af596da85c6a84796e63c9d10c11f2077129eaf",
+  "source": "MalwareBazaar signature=Phobos first_seen=2024-01-11 12:05:27 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0261",
+  "sha256": "f146915a0298daff26ffe85a42b9a9ef68e7a148e3dbe3bc43abb283d96facbd",
+  "source": "MalwareBazaar signature=Phobos first_seen=2024-01-02 09:10:53 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0262",
+  "sha256": "d68cd1a46733695e31c8d8604ad7f5658ebba343404d8443e1e64f0ee3e79a11",
+  "source": "MalwareBazaar signature=Phobos first_seen=2023-12-11 14:12:12 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0263",
+  "sha256": "763b04ef2d0954c7ecf394249665bcd71eeafebc3a66a27b010f558fd59dbdeb",
+  "source": "MalwareBazaar signature=Phobos first_seen=2023-11-22 14:30:52 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0264",
+  "sha256": "b609555a43a2e1151f9ee7b028d0141034bfce25487ef2ec826d2af714e15ee5",
+  "source": "MalwareBazaar signature=Phobos first_seen=2023-11-09 07:49:27 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0265",
+  "sha256": "c29630324d768c6e40b814164f6c2c6f33dd741392edc940cc852e67e1667a57",
+  "source": "MalwareBazaar signature=Phobos first_seen=2023-11-02 08:14:57 (CC0)"
+ },
+ {
+  "id": "mb-Phobos-0266",
+  "sha256": "30e90f33067608e8e7f4d57fd6903adb5eccb91bf426c56569c16bf86f0d8971",
+  "source": "MalwareBazaar signature=Phobos first_seen=2023-10-30 07:25:46 (CC0)"
+ },
+ {
+  "id": "mb-PLAY-0267",
+  "sha256": "a782b9d82f21fb3aac32de6d24a8730eb39f1bd34bc590ca03fa6bb527c74fec",
+  "source": "MalwareBazaar signature=PLAY first_seen=2025-02-11 22:42:02 (CC0)"
+ },
+ {
+  "id": "mb-PLAY-0268",
+  "sha256": "7a55c8391fda90a5d4653fdebe2d685edb662859937e14b6756f45e29b76901d",
+  "source": "MalwareBazaar signature=PLAY first_seen=2024-07-26 11:39:45 (CC0)"
+ },
+ {
+  "id": "mb-Play-0269",
+  "sha256": "3f943430b49481aca6f57051ed0ced1a08038373f063afdd2423d8d72b19b545",
+  "source": "MalwareBazaar signature=Play first_seen=2024-07-26 11:39:39 (CC0)"
+ },
+ {
+  "id": "mb-PLAY-0270",
+  "sha256": "bc381dbeff70b5869fa737860c8cd8a8684cc768981beb55543499efcd32bab7",
+  "source": "MalwareBazaar signature=PLAY first_seen=2024-06-27 02:15:25 (CC0)"
+ },
+ {
+  "id": "mb-PLAY-0271",
+  "sha256": "9c7e55441fa5a460320dce5005358d820aec2386982fb3d77d52ce89b3d59744",
+  "source": "MalwareBazaar signature=PLAY first_seen=2023-05-13 22:58:41 (CC0)"
+ },
+ {
+  "id": "mb-PLAY-0272",
+  "sha256": "952fec5f9e7137951700d7e4239728f903e360b3fdb0332deb9448bdc31c2f3f",
+  "source": "MalwareBazaar signature=PLAY first_seen=2022-10-24 15:20:16 (CC0)"
+ },
+ {
+  "id": "mb-PLAY-0273",
+  "sha256": "dd101db5d9503f33a0c23d79da3642e999375748f7c1532e98c813b114bdfa1a",
+  "source": "MalwareBazaar signature=PLAY first_seen=2022-10-13 09:35:10 (CC0)"
+ },
+ {
+  "id": "mb-PLAY-0274",
+  "sha256": "006ae41910887f0811a3ba2868ef9576bbd265216554850112319af878f06e55",
+  "source": "MalwareBazaar signature=PLAY first_seen=2022-09-01 20:55:55 (CC0)"
+ },
+ {
+  "id": "mb-Royal-0275",
+  "sha256": "09a79e5e20fa4f5aae610c8ce3fe954029a91972b56c6576035ff7e0ec4c1d14",
+  "source": "MalwareBazaar signature=Royal first_seen=2023-05-03 22:09:34 (CC0)"
+ },
+ {
+  "id": "mb-Royal-0276",
+  "sha256": "b64acb7dcc968b9a3a4909e3fddc2e116408c50079bba7678e85fee82995b0f4",
+  "source": "MalwareBazaar signature=Royal first_seen=2023-02-04 20:29:50 (CC0)"
+ },
+ {
+  "id": "mb-Royal-0277",
+  "sha256": "06abc46d5dbd012b170c97d142c6b679183159197e9d3f6a76ba5e5abf999725",
+  "source": "MalwareBazaar signature=Royal first_seen=2023-02-03 17:58:14 (CC0)"
+ },
+ {
+  "id": "mb-Royal-0278",
+  "sha256": "b57e5f0c857e807a03770feb4d3aa254d2c4c8c8d9e08687796be30e2093286c",
+  "source": "MalwareBazaar signature=Royal first_seen=2023-02-02 10:27:25 (CC0)"
+ },
+ {
+  "id": "mb-Royal-0279",
+  "sha256": "beef7e428f26c583dd92962cbe886f2e4286825a1637b7a427ce84139ab6307a",
+  "source": "MalwareBazaar signature=Royal first_seen=2023-01-30 11:36:54 (CC0)"
+ },
+ {
+  "id": "mb-Royal-0280",
+  "sha256": "8e01ecf9d804454f34eeceb0f7793f4884be8868886a646526419fc2e2bbb648",
+  "source": "MalwareBazaar signature=Royal first_seen=2023-01-02 18:06:31 (CC0)"
+ },
+ {
+  "id": "mb-Royal-0281",
+  "sha256": "f484f919ba6e36ff33e4fb391b8859a94d89c172a465964f99d6113b55ced429",
+  "source": "MalwareBazaar signature=Royal first_seen=2022-10-12 19:45:41 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0282",
+  "sha256": "ee35526d4b26d6cccbdc1fc8e6c94cf02e5f9be32b6b43390167804a0ce6c50f",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2025-04-11 02:38:35 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0283",
+  "sha256": "8f368b029a3a5517cb133529274834585d087a2d3a5875d03ea38e5774019c8a",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2024-08-05 09:31:16 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0284",
+  "sha256": "d6b7b27e13700aaa7f108bf9e76473717a7a1665198e9aafcc2d2227ca11bba9",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2023-11-20 23:00:41 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0285",
+  "sha256": "8da85cb00f7ba5e8c23b058d31a4b169c18936a8f7181015ce27e871d8b8cccd",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2023-08-11 03:06:05 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0286",
+  "sha256": "6cbc05acf871c106f7804069fffef908472a31ea1a782add45a100d14c8f5ea0",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2023-05-09 03:13:36 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0287",
+  "sha256": "91450f9e8aeb0361867cdefc0bb7e5bad8941b5081db549d34a91072df4db5dc",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2023-03-29 03:10:30 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0288",
+  "sha256": "7cdbe203acf89434221c69804bf8bd1e44b413376fbb509301c80a84d73e3ee9",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2023-03-10 18:58:02 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0289",
+  "sha256": "79a98588b501d1fdb5de009a49dccaaf2f7683407c856f5007c062f36823aad0",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2023-03-10 18:58:00 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0290",
+  "sha256": "6b22aa631597af44672174cec2c7e6c87741db9bcca6c59cf54eade02dae451b",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2023-03-10 18:57:59 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0291",
+  "sha256": "a9643eb83d509ad4eac20a2a89d8571f8d781979ad078e89f5b75b4bcb16f65e",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2023-03-09 18:16:28 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0292",
+  "sha256": "bf575ce1c9425bc44f5cabbc34366e0e92ef369db0a8b69942c5bdb1cca9b800",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2022-12-20 10:40:41 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0293",
+  "sha256": "23bdeb9ae6a8f414c33ed8baf2de46477d0bc7f469dd543d60332a04e0b7c039",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2022-08-31 17:51:23 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0294",
+  "sha256": "7a8a0e69f5b95082af078c47676bab17c0210d6c2d97e2631d147ead1a4505d3",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2022-06-05 10:10:25 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0295",
+  "sha256": "61e88158da4636ab0c11db75e376f42e11a02ebe0387223934fb10944b52794f",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2022-03-21 16:01:10 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0296",
+  "sha256": "23f8aa94ffb3c08a62735fe7fee5799880a8f322ce1d55ec49a13a3f85312db2",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2022-02-17 12:06:53 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0297",
+  "sha256": "40b865d1c3ab1b8544bcf57c88edd30679870d40b27d62feb237a19f0c5f9cd1",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2022-01-28 10:28:24 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0298",
+  "sha256": "e6762cb7d09cd90d5469e3c3bfc3b47979cd67aa06c06e893015a87b0348c32c",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2021-08-31 22:58:57 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0299",
+  "sha256": "cc4a0b4080844e20fb9535679f7b09a3e2449729ce1815d1e5a64272b0225465",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2021-08-31 22:58:42 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0300",
+  "sha256": "a1ce52437252001b56c9ccd2d2da46240dc38db8074a5ed39a396e8c8e387fc2",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2021-08-31 22:55:48 (CC0)"
+ },
+ {
+  "id": "mb-Ryuk-0301",
+  "sha256": "60ef0ca5e6e7d62a7750cfe1c0b08d473cb19a6817a799f035ac56e0d27ce3df",
+  "source": "MalwareBazaar signature=Ryuk first_seen=2021-05-24 13:03:43 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0302",
+  "sha256": "6727edbb5d6abee908851a8c5fd7b4aca6d664634fdcdfc15e04502b960abbc5",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2024-09-09 10:04:25 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0303",
+  "sha256": "464622890dea3c326440b7d1f6da9f63dd2dfd98678965aa220ed62773a2cc70",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2024-07-25 01:41:26 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0304",
+  "sha256": "81689f1be92c8fb7e94fe241441c7eb43cfb77c6d23592b0248566bd709ff2ed",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-11-20 23:02:51 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0305",
+  "sha256": "6628de7ffbbe168a4fa9ff0a1a29b54e88a32e5963db0dd1aea4b80102c8ce01",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-11-16 23:54:16 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0306",
+  "sha256": "133bf8be0cf7003b83b03579970997d408a930e58ec2726715140520900c06de",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-11-16 23:49:49 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0307",
+  "sha256": "17d153a225ea04a229862875795eeec0adb8c3e2769ba0e05073baaf86850467",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-11-16 23:48:35 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0308",
+  "sha256": "3cff33197edc918d47d08f44d6ddbdda157337f0ad58288d15746cf72c0e4c57",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-11-16 23:46:41 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0309",
+  "sha256": "3fdad99a17a6766fe396081f82394f5e2da0142651427da64a5b6e28c9df2fd4",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-11-16 23:45:37 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0310",
+  "sha256": "42c28feb23c992a350673d63413bf11bc816d00a079462ab524934219d46430d",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-11-16 23:44:28 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0311",
+  "sha256": "5cba3e44271279e747a67dd312d4dca18832b5a850ea6b85a460846ef0101fb6",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-11-16 23:40:41 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0312",
+  "sha256": "5d9b75e2cb84333c6b56604ce47af75b11f80bf9079054f6619251b68357d87c",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-11-16 23:39:05 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0313",
+  "sha256": "3e6fbc358e0204cb67a41b05771fac74f1b49737c7ab7138e415c7e9628ef545",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-08-22 14:18:46 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0314",
+  "sha256": "15ef2d6ef402a46165be39d9dbc0081cf28ebca0f407306dd80ac3a73a32c07b",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-08-07 08:21:26 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0315",
+  "sha256": "d09338f3248b7c43b4c58274d453732fca910a0cee2ca50a2b72fe0364fb615c",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-08-06 17:43:35 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0316",
+  "sha256": "93ce973daa9687f185966b3133f7003006655ec9d5bf3edb881efaf0e4fbafc7",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-05-12 05:11:50 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0317",
+  "sha256": "50fdb342de90ce63c31625156beb9ed968bf11527ce7c4c3bd4a3f3f7c4cf730",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-04-22 03:50:37 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0318",
+  "sha256": "41a94f3cd67e479980e15c3e5fe56ad49593e8f3100a7c886397af5f7640c998",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-04-14 02:52:23 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0319",
+  "sha256": "ff0d99ed61293668c0a81cc3e0ead43d1c7392ac351e34e1219f22a1b671aa72",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-03-27 04:00:03 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0320",
+  "sha256": "2896b38ec3f5f196a9d127dbda3f44c7c29c844f53ae5f209229d56fd6f2a59c",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-03-21 19:08:11 (CC0)"
+ },
+ {
+  "id": "mb-Sodinokibi-0321",
+  "sha256": "5168a54f2a95db57fee8d606918b80792d84e0990936a86b4f0030ec47624e85",
+  "source": "MalwareBazaar signature=Sodinokibi first_seen=2023-03-08 20:32:52 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0322",
+  "sha256": "8098d0cf7a2460b14d7145b0c15a183c5fdbaa9e3932b1ee701aa4c2d59c0d9c",
+  "source": "MalwareBazaar signature=Stop first_seen=2026-09-21 05:10:37 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0323",
+  "sha256": "07435999bf65a3c697585c56eba4682af0cc0dcfad68f7c5e748a195bdad27cf",
+  "source": "MalwareBazaar signature=Stop first_seen=2026-07-07 15:15:34 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0324",
+  "sha256": "2cf960125358486447a378c9b410169dc93dce2d8ad75cb5aee7789536448929",
+  "source": "MalwareBazaar signature=Stop first_seen=2026-03-04 06:00:11 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0325",
+  "sha256": "858e70ca9281a346bf5399b181643aba478960142637460fea7b7d14d3192c01",
+  "source": "MalwareBazaar signature=Stop first_seen=2025-05-01 21:27:08 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0326",
+  "sha256": "7bc2928ce06e7db7bfe0bf3f2c2d2ff9df7f0a8041ea8c593dd0b912c1c3d3fd",
+  "source": "MalwareBazaar signature=Stop first_seen=2025-01-24 03:36:23 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0327",
+  "sha256": "3f1596b4ebd177ec46e57ea0e6d208f32c1ebb93b448a4b5318cc116293d1e71",
+  "source": "MalwareBazaar signature=Stop first_seen=2025-01-01 21:01:18 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0328",
+  "sha256": "4a817eb1c641ecca40e08468449969171576fa52b9088917e552080fad4c0941",
+  "source": "MalwareBazaar signature=Stop first_seen=2024-10-27 17:30:44 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0329",
+  "sha256": "d83013d86062dab8e194ad14da91a214d2e539d1a9fff3e29c9e2e02f4bf9d07",
+  "source": "MalwareBazaar signature=Stop first_seen=2024-10-27 17:29:28 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0330",
+  "sha256": "e01c0429a58b33013305aab35ef863cd2b88962e479e39566a687ca37c68510f",
+  "source": "MalwareBazaar signature=Stop first_seen=2024-10-05 14:24:29 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0331",
+  "sha256": "2a6c90c8db27e6ac04c7e339dfe4b3c2d47a292bcf6fc1c5b4e0ae62fc81ff84",
+  "source": "MalwareBazaar signature=Stop first_seen=2024-09-02 16:19:10 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0332",
+  "sha256": "e0d537f8669e6764bf4a4b8f4013ec219958749a5fde8b11fb52faaedde3cada",
+  "source": "MalwareBazaar signature=Stop first_seen=2024-08-30 04:15:09 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0333",
+  "sha256": "b377b7b8211e454117ba3d6cd6bb1ac84c0105c8647187cb5cf19ad50c9d26b9",
+  "source": "MalwareBazaar signature=Stop first_seen=2024-08-26 21:29:09 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0334",
+  "sha256": "1e1bc32c5d4d0cae5310d34827be61eb087dc6aca7a7d767c77529b41e720a81",
+  "source": "MalwareBazaar signature=Stop first_seen=2024-08-21 06:30:18 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0335",
+  "sha256": "d343ea857cdf97aa0ccfd14970425c6888bd216d36ad7f6255a044bed36a4b2a",
+  "source": "MalwareBazaar signature=Stop first_seen=2024-08-18 11:22:21 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0336",
+  "sha256": "f7561de520f21434830d40d74904e93125b76407d477411622bbd829283ba8c4",
+  "source": "MalwareBazaar signature=Stop first_seen=2024-08-13 19:57:34 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0337",
+  "sha256": "284ae9899ae53d03d27bd3f72892d843fe5bbecb097f52fc0b1b37d1040401d0",
+  "source": "MalwareBazaar signature=Stop first_seen=2024-08-10 14:10:07 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0338",
+  "sha256": "3b8d07693e296aee36e7607c71503d981396a21b367e169146afdd052cdcf4d1",
+  "source": "MalwareBazaar signature=Stop first_seen=2024-08-09 08:47:02 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0339",
+  "sha256": "be65a8d884dbb5c292c2ae94591cc6c86909bcd7ddb42588932afaf9ce15728e",
+  "source": "MalwareBazaar signature=Stop first_seen=2024-07-29 22:59:44 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0340",
+  "sha256": "202259937df72d3e7e341ce852a48938616e0d98a091d976f5342bf82e132ce3",
+  "source": "MalwareBazaar signature=Stop first_seen=2024-07-24 23:20:17 (CC0)"
+ },
+ {
+  "id": "mb-Stop-0341",
+  "sha256": "4f1bcdcbc93f0edf7a5b94c5da7b46ee72d4ba9619862036ed1cb202a07385c2",
+  "source": "MalwareBazaar signature=Stop first_seen=2024-07-24 22:59:12 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0342",
+  "sha256": "a576ee22dec4bc97fc6082d0dd9c30a582cd0f8aa35ab97d153843f3fac41ff6",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-17 22:15:17 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0343",
+  "sha256": "a45d9932f01bc4fd5fe80558464fcb6848c025483acf5c1c7519d5471abecce4",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-17 21:15:10 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0344",
+  "sha256": "78e25638e490f326551d803a608c0df0f7e5af2747f124078237301737f63b2b",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-16 10:15:08 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0345",
+  "sha256": "b2f356e15402e11fb6292b91a97f7f9a8f15cb323c5d43423b01bee04eef2746",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-16 01:15:09 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0346",
+  "sha256": "caa74155a24da662ebe423ba7d53ff54f3d34f3c405a2c9a9f047d0cc1edb46b",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-15 07:15:14 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0347",
+  "sha256": "ddf17dbf5744c80c47251b34bb7dbb5c47fbcf200380fa1178b8a21a6c043ef6",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-14 17:16:18 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0348",
+  "sha256": "145d052ce242bf156d71406eb0e9f10893d498bcbc495b2945d725c6b300703e",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-13 11:37:56 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0349",
+  "sha256": "9022ae6065442bb7819c28dc3f06674bcc38a9e2effd896609433a9d1cd81ec9",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-13 11:15:57 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0350",
+  "sha256": "c9f871fe3e4834d05fba569ee47bd00a07273203382309fd994002c0e9ff6968",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-13 02:16:18 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0351",
+  "sha256": "23bcf6f348b1e1713df5169efd393ec2049f0b618a593e281060c86a8785bd7e",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-12 22:15:19 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0352",
+  "sha256": "b09fadd94d841637d7866f587280cfb6bfb6337d94e35c393ed5c38f5f9d5075",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-12 21:16:06 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0353",
+  "sha256": "869e4c9ac414fe02efd3003a8690f7940b3a7b5a3ba0841043f68fe8fd38c104",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-12 11:18:59 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0354",
+  "sha256": "9213b83aa454f4c45e0d764042ac1a3d6f2f37d22aa95b660c81b8009e0d4b06",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-12 04:16:01 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0355",
+  "sha256": "a5f0ad9e85500f92821f8c22cafa0e294ec514f876af0881f59a3891e63251d5",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-11 22:16:02 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0356",
+  "sha256": "7e8209a4bad67901c826655b61e66c3d0569d3fdd85da77634050d3018b3dc29",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-11 21:15:51 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0357",
+  "sha256": "e8cfa9a30a3a91265ef0c1854ccf055befacdb8370aebc166f111cc4f40c01ff",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-11 16:26:04 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0358",
+  "sha256": "c77785269a54df0173e98b8a53a22594a104e701a5132bd53d03f4cb0f285c21",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-11 09:16:16 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0359",
+  "sha256": "e9f75925a4da2748957701e7a8b25b0b9e724fd86a7d603d099d918f3b34e19a",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-10 16:16:26 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0360",
+  "sha256": "e58536bb0fb12bfe4253f44f46f4aedbdaa37d195c31d1976e8cb78e925f1d76",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-10 15:16:23 (CC0)"
+ },
+ {
+  "id": "mb-WannaCry-0361",
+  "sha256": "dec381ad98ee824cd95313883bc4a17244e8c3a4f37de3b0354fb9f636b2134b",
+  "source": "MalwareBazaar signature=WannaCry first_seen=2026-10-10 14:16:20 (CC0)"
+ },
+ {
+  "id": "RANSOMEYE-LAB-STAND-IN-D053",
+  "sha256": "47c6680ec5a0a5ab0b470472cb2d4d45738f144d808e17e0f249858362570ebd",
+  "source": "RansomEye laboratory stand-in (D-053): a harmless fixed text file, not malware"
+ }
+]

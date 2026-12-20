@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+models/ollama-v0.34.3/
+models/ollama-models/

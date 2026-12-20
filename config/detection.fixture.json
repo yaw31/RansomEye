@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "version": "m2-fixture-1",
+  "fixture": true,
+  "hashes": [
+    {
+      "id": "harmless-marker-v1",
+      "sha256": "7ce4ec2dcfea1fdcb9180e468221a028c00507b845eff4f513715a224f614a1e",
+      "source": "Software fixture only; not a malware intelligence entry"
+    }
+  ],
+  "decoys": [
+    "ransomeye-decoy.txt"
+  ],
+  "ransom_note_names": [
+    "readme_recovery_test.txt"
+  ],
+  "recovery_commands": false,
+  "yara": {
+    "version": "fixture-rule-1",
+    "source": "rule RansomEye_Harmless_Fixture { meta: purpose = \"software fixture only\" strings: $marker = \"RansomEye harmless static test marker v1\" condition: $marker }"
+  }
+}
